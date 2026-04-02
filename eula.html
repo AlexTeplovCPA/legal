@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>End-User License Agreement — Teplov CPA Tax Review</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:         #0d1b2a;
+      --navy-heading: #1a2e42;
+      --orange:       #e8562a;
+      --orange-dark:  #c94520;
+      --page-bg:      #f4f6f6;
+      --white:        #ffffff;
+      --body-text:    #3d3d3d;
+      --muted:        #6b7280;
+      --border:       #dde2e6;
+    }
+
+    body {
+      background: var(--page-bg);
+      color: var(--body-text);
+      font-family: 'Open Sans', sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    /* NAV */
+    nav {
+      background: var(--navy);
+      padding: 0 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .logo {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--orange);
+      text-decoration: none;
+    }
+    .nav-link {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.7);
+      text-decoration: none;
+    }
+    .nav-link:hover { color: #fff; }
+
+    /* HERO */
+    .hero {
+      background: var(--navy);
+      padding: 4.5rem 2rem 4rem;
+      text-align: center;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.75rem, 4vw, 2.75rem);
+      color: var(--white);
+      line-height: 1.2;
+      max-width: 680px;
+      margin: 0 auto 0.75rem;
+    }
+    .hero-sub {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.45);
+    }
+
+    /* CONTENT */
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 3rem 2rem 5rem;
+    }
+
+    .doc-meta {
+      display: flex;
+      gap: 2.5rem;
+      flex-wrap: wrap;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--orange);
+      padding: 1rem 1.5rem;
+      margin-bottom: 2rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .doc-meta span strong { color: var(--navy-heading); font-weight: 600; }
+
+    .intro-callout {
+      background: var(--white);
+      border: 1px solid var(--border);
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 2rem;
+      font-size: 0.95rem;
+      line-height: 1.75;
+    }
+
+    /* Accordion-style sections */
+    .section {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-top: none;
+      padding: 2rem 2.25rem;
+    }
+    .section:first-of-type { border-top: 1px solid var(--border); }
+
+    .section-label {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 0.4rem;
+    }
+    .section h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--navy-heading);
+      margin-bottom: 1rem;
+      line-height: 1.35;
+    }
+
+    p { margin-bottom: 0.85rem; }
+    p:last-child { margin-bottom: 0; }
+
+    ul { margin: 0.5rem 0 0.85rem 1.4rem; }
+    ul li { margin-bottom: 0.4rem; }
+    ul li::marker { color: var(--orange); }
+
+    a { color: var(--orange); text-decoration: none; font-weight: 600; }
+    a:hover { color: var(--orange-dark); text-decoration: underline; }
+
+    .caps-block {
+      background: var(--page-bg);
+      border-left: 3px solid var(--border);
+      padding: 1rem 1.25rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.65;
+      margin-bottom: 0.75rem;
+    }
+    .caps-block:last-child { margin-bottom: 0; }
+
+    .doc-footer {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--orange);
+      padding: 1.75rem 2.25rem;
+      margin-top: 2rem;
+    }
+    .doc-footer strong {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--navy-heading);
+      margin-bottom: 0.3rem;
+    }
+    .doc-footer p { font-size: 0.875rem; color: var(--muted); }
+
+    /* SITE FOOTER */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.4);
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.8rem;
+    }
+    footer a { color: rgba(255,255,255,0.55); text-decoration: none; }
+    footer a:hover { color: var(--orange); }
+
+    @media (max-width: 600px) {
+      main { padding: 2rem 1rem 3rem; }
+      .section { padding: 1.5rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="https://teplov.ca">Teplov CPA</a>
+  <a class="nav-link" href="./privacy.html">Privacy Policy</a>
+</nav>
+
+<div class="hero">
+  <span class="eyebrow">Legal</span>
+  <h1>End-User License Agreement</h1>
+  <p class="hero-sub">Teplov CPA Tax Review Application</p>
+</div>
+
+<main>
+
+  <div class="doc-meta">
+    <span><strong>Effective Date:</strong> April 2, 2026</span>
+    <span><strong>Version:</strong> 1.0</span>
+    <span><strong>Application:</strong> Teplov CPA Tax Review</span>
+  </div>
+
+  <div class="intro-callout">
+    Please read this End-User License Agreement carefully before using the Teplov CPA Tax Review application. By accessing or using the application, you agree to be bound by these terms.
+  </div>
+
+  <div class="section" style="border-top:1px solid var(--border);">
+    <div class="section-label">Section 1</div>
+    <h2>Parties</h2>
+    <p>This Agreement is between <strong>Teplov CPA</strong> ("Licensor," "we," "us"), a professional accounting practice registered in Ontario, Canada, and the individual or entity ("User," "you") accessing the Teplov CPA Tax Review application ("Application").</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 2</div>
+    <h2>License Grant</h2>
+    <p>Subject to the terms of this Agreement, Teplov CPA grants you a limited, non-exclusive, non-transferable, revocable license to access and use the Application solely for your internal accounting, bookkeeping, and tax preparation purposes.</p>
+    <p>This license does not include the right to:</p>
+    <ul>
+      <li>Sublicense, sell, resell, transfer, or assign the Application or your rights to any third party;</li>
+      <li>Modify, adapt, translate, or create derivative works based on the Application;</li>
+      <li>Reverse-engineer, decompile, disassemble, or otherwise attempt to derive the source code;</li>
+      <li>Use the Application to provide services to third parties on a commercial basis without prior written consent.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 3</div>
+    <h2>QuickBooks Online Integration</h2>
+    <p>The Application connects to QuickBooks Online ("QBO") via the Intuit Developer API. By using this integration, you authorize the Application to access your QBO account data, including your general ledger, chart of accounts, and transaction records, solely to provide the services described herein.</p>
+    <p>You are responsible for maintaining your QBO account credentials and ensuring you have authority to authorize such access. Teplov CPA is not affiliated with Intuit Inc. beyond standard API integration.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 4</div>
+    <h2>Professional Scope and Limitations</h2>
+    <p>The Application is an AI-assisted analytical tool designed to support CPA-supervised tax preparation and GL review. Output generated by the Application — including T2125 line assignments, personal-use flags, and CCA candidates — constitutes preliminary analysis only and does not constitute professional accounting, tax, or legal advice.</p>
+    <p>All Application output must be reviewed and approved by a qualified CPA before use in any filing, financial statement, or regulatory submission. Teplov CPA accepts no liability for decisions made based solely on Application output without professional review.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 5</div>
+    <h2>Data and Confidentiality</h2>
+    <p>Financial data accessed through the Application is treated as confidential. We will not share, sell, or disclose your financial data to third parties except as required by law or as necessary to provide the service. Please review our <a href="./privacy.html">Privacy Policy</a> for full details on data handling.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 6</div>
+    <h2>Intellectual Property</h2>
+    <p>The Application, including its source code, T2125 mapping logic, analysis methodology, and all related materials, is the intellectual property of Teplov CPA. This Agreement does not transfer any ownership interest to you. All rights not expressly granted are reserved.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 7</div>
+    <h2>Disclaimer of Warranties</h2>
+    <div class="caps-block">
+      THE APPLICATION IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. TEPLOV CPA DOES NOT WARRANT THAT THE APPLICATION WILL BE ERROR-FREE, UNINTERRUPTED, OR FREE OF INACCURACIES IN TAX LINE ASSIGNMENTS.
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 8</div>
+    <h2>Limitation of Liability</h2>
+    <div class="caps-block">
+      TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, TEPLOV CPA SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING LOSS OF PROFITS OR DATA, ARISING OUT OF OR IN CONNECTION WITH YOUR USE OF THE APPLICATION, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+    </div>
+    <div class="caps-block">
+      OUR TOTAL CUMULATIVE LIABILITY SHALL NOT EXCEED THE AMOUNTS PAID BY YOU TO TEPLOV CPA IN THE TWELVE MONTHS PRECEDING THE CLAIM.
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 9</div>
+    <h2>Termination</h2>
+    <p>This Agreement is effective until terminated. Teplov CPA may terminate this Agreement immediately if you breach any of its terms. Upon termination, you must cease all use of the Application. Sections 6, 7, 8, and 10 survive termination.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 10</div>
+    <h2>Governing Law</h2>
+    <p>This Agreement shall be governed by and construed in accordance with the laws of the Province of Ontario and the federal laws of Canada applicable therein, without regard to conflict of law principles. Any disputes shall be subject to the exclusive jurisdiction of the courts of Ontario.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 11</div>
+    <h2>Changes to This Agreement</h2>
+    <p>Teplov CPA reserves the right to modify this Agreement at any time. Updated versions will be posted at this URL with a revised effective date. Continued use of the Application following any modification constitutes acceptance of the updated terms.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 12</div>
+    <h2>Contact</h2>
+    <p>For questions regarding this Agreement, please contact us at <a href="https://teplov.ca">teplov.ca</a>.</p>
+  </div>
+
+  <div class="doc-footer">
+    <strong>Teplov CPA</strong>
+    <p>Professional Accounting Services &nbsp;·&nbsp; Ontario, Canada &nbsp;·&nbsp; CPA Ontario Member</p>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 Teplov CPA. All rights reserved. &nbsp;&nbsp;·&nbsp;&nbsp; <a href="https://teplov.ca">teplov.ca</a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="./privacy.html">Privacy Policy</a></p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Teplov CPA Tax Review</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:         #0d1b2a;
+      --navy-heading: #1a2e42;
+      --orange:       #e8562a;
+      --orange-dark:  #c94520;
+      --page-bg:      #f4f6f6;
+      --white:        #ffffff;
+      --body-text:    #3d3d3d;
+      --muted:        #6b7280;
+      --border:       #dde2e6;
+    }
+
+    body {
+      background: var(--page-bg);
+      color: var(--body-text);
+      font-family: 'Open Sans', sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    /* NAV */
+    nav {
+      background: var(--navy);
+      padding: 0 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .logo {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--orange);
+      text-decoration: none;
+    }
+    .nav-link {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.7);
+      text-decoration: none;
+    }
+    .nav-link:hover { color: #fff; }
+
+    /* HERO */
+    .hero {
+      background: var(--navy);
+      padding: 4.5rem 2rem 4rem;
+      text-align: center;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.75rem, 4vw, 2.75rem);
+      color: var(--white);
+      line-height: 1.2;
+      max-width: 680px;
+      margin: 0 auto 0.75rem;
+    }
+    .hero-sub {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.45);
+    }
+
+    /* CONTENT */
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 3rem 2rem 5rem;
+    }
+
+    .doc-meta {
+      display: flex;
+      gap: 2.5rem;
+      flex-wrap: wrap;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--orange);
+      padding: 1rem 1.5rem;
+      margin-bottom: 2rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .doc-meta span strong { color: var(--navy-heading); font-weight: 600; }
+
+    .intro-callout {
+      background: var(--white);
+      border: 1px solid var(--border);
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 2rem;
+      font-size: 0.95rem;
+      line-height: 1.75;
+    }
+
+    .section {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-top: none;
+      padding: 2rem 2.25rem;
+    }
+    .section:first-of-type { border-top: 1px solid var(--border); }
+
+    .section-label {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 0.4rem;
+    }
+    .section h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--navy-heading);
+      margin-bottom: 1rem;
+      line-height: 1.35;
+    }
+
+    p { margin-bottom: 0.85rem; }
+    p:last-child { margin-bottom: 0; }
+
+    ul { margin: 0.5rem 0 0.85rem 1.4rem; }
+    ul li { margin-bottom: 0.4rem; }
+    ul li::marker { color: var(--orange); }
+
+    a { color: var(--orange); text-decoration: none; font-weight: 600; }
+    a:hover { color: var(--orange-dark); text-decoration: underline; }
+
+    /* Data table */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 0.9rem;
+    }
+    .data-table th {
+      background: var(--page-bg);
+      text-align: left;
+      padding: 0.65rem 1rem;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--navy-heading);
+      border-bottom: 2px solid var(--orange);
+    }
+    .data-table td {
+      padding: 0.65rem 1rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .data-table tr:last-child td { border-bottom: none; }
+
+    /* highlight boxes */
+    .highlight-box {
+      background: var(--page-bg);
+      border-left: 3px solid var(--orange);
+      padding: 1rem 1.25rem;
+      font-size: 0.9rem;
+      line-height: 1.7;
+      margin: 0.75rem 0;
+    }
+
+    .doc-footer {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--orange);
+      padding: 1.75rem 2.25rem;
+      margin-top: 2rem;
+    }
+    .doc-footer strong {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--navy-heading);
+      margin-bottom: 0.3rem;
+    }
+    .doc-footer p { font-size: 0.875rem; color: var(--muted); }
+
+    /* SITE FOOTER */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.4);
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.8rem;
+    }
+    footer a { color: rgba(255,255,255,0.55); text-decoration: none; }
+    footer a:hover { color: var(--orange); }
+
+    @media (max-width: 600px) {
+      main { padding: 2rem 1rem 3rem; }
+      .section { padding: 1.5rem 1.25rem; }
+      .data-table th, .data-table td { padding: 0.5rem 0.75rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="https://teplov.ca">Teplov CPA</a>
+  <a class="nav-link" href="./eula.html">License Agreement</a>
+</nav>
+
+<div class="hero">
+  <span class="eyebrow">Legal</span>
+  <h1>Privacy Policy</h1>
+  <p class="hero-sub">Teplov CPA Tax Review Application</p>
+</div>
+
+<main>
+
+  <div class="doc-meta">
+    <span><strong>Effective Date:</strong> April 2, 2026</span>
+    <span><strong>Version:</strong> 1.0</span>
+    <span><strong>Application:</strong> Teplov CPA Tax Review</span>
+  </div>
+
+  <div class="intro-callout">
+    This Privacy Policy describes how Teplov CPA collects, uses, and protects information when you use the Teplov CPA Tax Review application. We take the confidentiality of your financial data seriously.
+  </div>
+
+  <div class="section" style="border-top:1px solid var(--border);">
+    <div class="section-label">Section 1</div>
+    <h2>Who We Are</h2>
+    <p><strong>Teplov CPA</strong> is a professional accounting practice registered in Ontario, Canada. Alex Teplov, CPA is the data controller responsible for this Application.</p>
+    <p>The Application is built to assist with general ledger analysis and Canadian tax preparation, specifically the T2125 Business and Professional Activities schedule.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 2</div>
+    <h2>Data We Access</h2>
+    <p>When you connect your QuickBooks Online account to the Application, we access the following data solely to provide our services:</p>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Data Type</th>
+          <th>Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Chart of accounts</td>
+          <td>Account list retrieval and T2125 mapping</td>
+        </tr>
+        <tr>
+          <td>General ledger transactions</td>
+          <td>Income and expense analysis</td>
+        </tr>
+        <tr>
+          <td>Balance sheet and P&amp;L summary</td>
+          <td>Year-end tax preparation support</td>
+        </tr>
+        <tr>
+          <td>Line-level transaction detail</td>
+          <td>CPA review and reclassification</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>We do not access personal contact information, banking credentials, payroll records, or any data outside the scope of GL analysis.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 3</div>
+    <h2>How We Use Your Data</h2>
+    <p>Your financial data is used exclusively to:</p>
+    <ul>
+      <li>Retrieve and display your general ledger for CPA review;</li>
+      <li>Map expense accounts to CRA T2125 lines and flag items requiring professional judgment;</li>
+      <li>Generate structured analysis workpapers for your CPA's review;</li>
+      <li>Support preparation of your Canadian income tax return.</li>
+    </ul>
+    <p>We do not use your financial data for marketing, analytics, model training, or any purpose unrelated to your tax file.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 4</div>
+    <h2>Third-Party Services</h2>
+    <p>The Application integrates with two third-party platforms:</p>
+    <div class="highlight-box">
+      <strong>Intuit QuickBooks Online API</strong> — retrieves your financial data. Your QBO data is governed by <a href="https://www.intuit.com/privacy/statement/" target="_blank" rel="noopener">Intuit's Privacy Statement</a>.
+    </div>
+    <div class="highlight-box">
+      <strong>Anthropic Claude API</strong> — powers AI-assisted analysis. Data passed to the API is subject to <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">Anthropic's Privacy Policy</a>. We do not instruct Anthropic to use your data for model training.
+    </div>
+    <p style="margin-top:0.85rem;">We do not sell, rent, or share your data with any other third parties.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 5</div>
+    <h2>Data Storage and Retention</h2>
+    <p>The Application currently operates locally on CPA-controlled infrastructure. Financial data retrieved from QBO is processed in memory and is not persistently stored on third-party servers by Teplov CPA.</p>
+    <p>Any workpapers or analysis outputs saved to disk are stored on the CPA's secure local system and are subject to professional record-keeping obligations under CPA Ontario standards (minimum 7 years for tax-related records).</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 6</div>
+    <h2>Security</h2>
+    <p>We implement appropriate technical and organizational measures to protect your financial data, including:</p>
+    <ul>
+      <li>OAuth 2.0 token-based authentication with Intuit — no password storage;</li>
+      <li>Access tokens stored locally in environment variables, never in version control;</li>
+      <li>Local-only processing — data is not transmitted to or stored on public cloud infrastructure by us;</li>
+      <li>Access limited to authorized Teplov CPA personnel only.</li>
+    </ul>
+    <p>No method of transmission or storage is 100% secure. We will notify affected users of any data breach as required under applicable Canadian privacy law.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 7</div>
+    <h2>Your Rights (PIPEDA)</h2>
+    <p>Under Canada's <em>Personal Information Protection and Electronic Documents Act</em> (PIPEDA) and Ontario privacy principles, you have the right to:</p>
+    <ul>
+      <li>Know what personal and financial information we hold about you;</li>
+      <li>Request access to or correction of that information;</li>
+      <li>Withdraw consent for our access to your QBO data by revoking API access through your Intuit account;</li>
+      <li>Request deletion of any data we hold, subject to legal retention obligations.</li>
+    </ul>
+    <p>To exercise these rights, contact us at <a href="https://teplov.ca">teplov.ca</a>.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 8</div>
+    <h2>Cookies and Tracking</h2>
+    <p>The Application itself does not use cookies, web tracking, or analytics. This legal information page, hosted on GitHub Pages, does not use any tracking scripts or third-party analytics.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 9</div>
+    <h2>Children's Privacy</h2>
+    <p>The Application is a professional accounting tool intended for use by adults operating businesses in Canada. We do not knowingly collect information from individuals under the age of 18.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 10</div>
+    <h2>Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Changes will be posted at this URL with a revised effective date. Continued use of the Application following notice of changes constitutes acceptance.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Section 11</div>
+    <h2>Contact Us</h2>
+    <p>For privacy inquiries, data access requests, or concerns, please contact us at <a href="https://teplov.ca">teplov.ca</a>. We will respond to privacy requests within 30 days as required under PIPEDA.</p>
+  </div>
+
+  <div class="doc-footer">
+    <strong>Teplov CPA</strong>
+    <p>Professional Accounting Services &nbsp;·&nbsp; Ontario, Canada &nbsp;·&nbsp; CPA Ontario Member</p>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 Teplov CPA. All rights reserved. &nbsp;&nbsp;·&nbsp;&nbsp; <a href="https://teplov.ca">teplov.ca</a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="./eula.html">End-User License Agreement</a></p>
+</footer>
+
+</body>
+</html>
